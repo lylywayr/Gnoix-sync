@@ -11,8 +11,5 @@
   ],
   "last_tags_failed": [],
   "runs": 2,
-  "ok": true,
-  "stopped": true,
-  "stopped_reason": "upstream deleted (repo id 999999999999, HTTP 404)",
-  "stopped_at": "2026-12-26T12:30:06Z"
+  "ok": true
 }
