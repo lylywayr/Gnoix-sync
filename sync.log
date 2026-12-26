@@ -2,3 +2,5 @@
 {"ts": "2026-12-26T12:27:52Z", "event": "sync", "branch": "up-to-date", "upstream_sha": "1568aed5fa66", "fork_sha": "1568aed5fa66", "tags_created": [], "tags_failed": [], "in_sync": true}
 {"ts": "2026-12-26T12:28:35Z", "event": "start", "repo": "lylywayr/Gnoix-sync", "upstream_id": "1427858501", "dry_run": false}
 {"ts": "2026-12-26T12:28:38Z", "event": "sync", "branch": "up-to-date", "upstream_sha": "1568aed5fa66", "fork_sha": "1568aed5fa66", "tags_created": ["v1.3.41"], "tags_failed": [], "in_sync": true}
+{"ts": "2026-12-26T12:29:11Z", "event": "start", "repo": "lylywayr/Gnoix-sync", "upstream_id": "999999999999", "dry_run": true}
+{"ts": "2026-12-26T12:29:11Z", "event": "stop_dry_run", "reason": "upstream deleted (repo id 999999999999, HTTP 404)"}
