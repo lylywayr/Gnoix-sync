@@ -28,6 +28,7 @@ jobs:
     timeout-minutes: 15
     env:
       GH_TOKEN: ${{ secrets.GH_PAT }}
+      GITHUB_TOKEN: ${{ github.token }}
       UPSTREAM_ID_OVERRIDE: ${{ inputs.upstream_id }}
       DRY_RUN: ${{ inputs.dry_run }}
     steps:
