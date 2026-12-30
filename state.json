@@ -1,15 +1,15 @@
 {
-  "last_checked": "2026-12-29T07:34:33Z",
+  "last_checked": "2026-12-30T07:01:41Z",
   "upstream": "oilycn/Gnoix",
   "upstream_id": "1427858501",
   "upstream_sha": "687bbff19004609852acf325362b44641e7d81fa",
   "fork": "lylywayr/Gnoix",
   "fork_sha": "687bbff19004609852acf325362b44641e7d81fa",
-  "last_branch_result": "fast-forward",
+  "last_branch_result": "up-to-date",
   "last_tags_created": [
-    "v1.3.42"
+    "v1.3.43"
   ],
   "last_tags_failed": [],
-  "runs": 6,
+  "runs": 7,
   "ok": true
 }
